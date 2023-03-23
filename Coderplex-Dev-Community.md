@@ -19,6 +19,7 @@ and more..
 - #CommitToLearn
 
 # Future Projects 
+- Social platform for learning (Twitter for Learning)
 - Chat
 - Forum/Threads 
 - Resources for learning 
