@@ -6,7 +6,7 @@
 - Members take a public commitment on Twitter to learn something new, tagging us and using common hashtag. 
 - Website consumes Twitter API and displays all the posts from members in a feed, based on tag and hashtag. 
 
-- Link to join Discord group. Not WhatsApp (for now)
+- Link to join [Discord](https://discord.gg/DTCgBXe) group. Not WhatsApp (for now)
 
 # Open Source Projects 
 ## List of open source projects the community will build, such as :
