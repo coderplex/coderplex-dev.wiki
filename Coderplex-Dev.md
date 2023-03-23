@@ -9,7 +9,10 @@
 - Link to join Discord group. Not WhatsApp (for now)
 
 # Open Source Projects 
-- List of open source projects the community will build, such as OpenRank (Open Source Hacker Rank) 
+## List of open source projects the community will build, such as :
+- OpenRank (Open Source Hacker Rank)
+- Hyperlink (Open Source Meetup.com) 
+and more..
 
 # Hashtag suggestions : 
 - #JuniorDevForLife
