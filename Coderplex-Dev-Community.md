@@ -1,8 +1,8 @@
 # Website : 
-- JAM stack website that takes advantage of Cloudflare/Netlify free stack to host
+- JAM stack website right now that takes advantage of Cloudflare/Netlify free stack to host
 - No backend / database storage, consume platform APIs instead
 
-# Coderplex Commitment 
+# Commitment to Learn 
 - Members take a public commitment on Twitter to learn something new, tagging us and using common hashtag. 
 - Website consumes Twitter API and displays all the posts from members in a feed, based on tag and hashtag. 
 
